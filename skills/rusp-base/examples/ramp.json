@@ -1,0 +1,25 @@
+{
+  "rule": "ramp",
+  "on": "2026-12-01",
+  "country": "RU",
+  "location": "Москва, условный учебный участок",
+  "stage": "design",
+  "work": "new",
+  "object": "public",
+  "open_access": true,
+  "route": "external_stair",
+  "uniform_slope": true,
+  "slope_permille": 45,
+  "measurement": "Учебный обмер марша без площадок. Наклонная длина измерена по поверхности.",
+  "date_context": {
+    "mode": "design",
+    "basis": "Условная дата учебного сравнения, без экспертизы"
+  },
+  "flight_mm": 13013.0,
+  "total_mm": 13013.0,
+  "rise_mm": 585.0,
+  "training": true,
+  "special_conditions": false,
+  "accessible_route": true,
+  "project_basis": "Учебный пример для проверки исходных параметров, основание требует подтверждения"
+}

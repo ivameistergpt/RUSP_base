@@ -1,0 +1,29 @@
+{
+  "rule": "reliability",
+  "on": "2026-12-01",
+  "country": "RU",
+  "location": "Москва, условный учебный участок",
+  "stage": "design",
+  "work": "new",
+  "object": "public",
+  "route": "main_combination",
+  "special_conditions": false,
+  "measurement": "Обезличенный учебный пример, условные данные",
+  "date_context": {
+    "mode": "design",
+    "basis": "Условная дата сравнения без экспертизы"
+  },
+  "project_basis": "Учебное допущение о выборе нормативного способа и проверке условий по заданию",
+  "limit_state": 1,
+  "brief": "Условное задание на проектирование",
+  "agreed": true,
+  "class_code": "КС-2",
+  "level": "normal",
+  "industrial_exception": false,
+  "gamma_n": 1,
+  "building_mm": 22000,
+  "span_mm": 18000,
+  "rc_cantilever_mm": 0,
+  "steel_cantilever_mm": 3000,
+  "training": true
+}

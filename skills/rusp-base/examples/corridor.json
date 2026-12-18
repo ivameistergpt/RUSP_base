@@ -1,0 +1,28 @@
+{
+  "rule": "corridor",
+  "on": "2026-12-01",
+  "country": "RU",
+  "location": "Москва, условный учебный участок",
+  "stage": "design",
+  "work": "new",
+  "object": "public",
+  "route": "accessible_corridor",
+  "special_conditions": false,
+  "measurement": "Обезличенный пример, условные данные",
+  "date_context": {
+    "mode": "design",
+    "basis": "Учебная дата сравнения без экспертизы"
+  },
+  "project_basis": "Учебное допущение о проверке условий по заданию и области действия",
+  "open_access": true,
+  "accessible_route": true,
+  "mode": "pockets",
+  "visible": true,
+  "turn": "none",
+  "dead_end": false,
+  "width_mm": 1500.0,
+  "height_mm": 2100.0,
+  "combined_mm": 1800.0,
+  "pocket_length_mm": 2000,
+  "training": true
+}

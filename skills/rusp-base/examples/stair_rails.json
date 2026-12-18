@@ -1,0 +1,25 @@
+{
+  "rule": "stair_rails",
+  "on": "2026-12-01",
+  "country": "RU",
+  "location": "Москва, условный учебный участок",
+  "stage": "design",
+  "work": "new",
+  "object": "public",
+  "route": "outdoor_stair",
+  "special_conditions": false,
+  "measurement": "Обезличенный пример, условные данные",
+  "date_context": {
+    "mode": "design",
+    "basis": "Учебная дата сравнения без экспертизы"
+  },
+  "project_basis": "Учебное допущение о проверке условий по заданию и области действия",
+  "open_access": true,
+  "accessible_route": true,
+  "guard_both": true,
+  "rails_both": true,
+  "guard_continuous": true,
+  "rails_continuous": true,
+  "standard_51261": true,
+  "training": true
+}

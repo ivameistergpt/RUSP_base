@@ -1,0 +1,31 @@
+{
+  "rule": "landing",
+  "on": "2026-12-01",
+  "country": "RU",
+  "location": "Москва, условный учебный участок",
+  "stage": "design",
+  "work": "new",
+  "object": "public",
+  "route": "external_stair",
+  "special_conditions": false,
+  "measurement": "Обезличенный учебный пример, условные данные",
+  "date_context": {
+    "mode": "design",
+    "basis": "Условная дата сравнения без экспертизы"
+  },
+  "project_basis": "Учебное допущение о выборе нормативного способа и проверке условий по заданию",
+  "open_access": true,
+  "accessible_route": true,
+  "two_way": true,
+  "turn": true,
+  "drainage": "transverse",
+  "drain_permille": 7,
+  "both_sides": true,
+  "aligned": true,
+  "width_mm": 1800.0,
+  "length_mm": 1500.0,
+  "curb_mm": 50.0,
+  "high_rail_mm": 900.0,
+  "low_rail_mm": 700.0,
+  "training": true
+}

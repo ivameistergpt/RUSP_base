@@ -1,0 +1,24 @@
+{
+  "rule": "porch",
+  "on": "2026-12-01",
+  "country": "RU",
+  "location": "Москва, условный учебный участок",
+  "stage": "design",
+  "work": "new",
+  "object": "public",
+  "route": "public_porch",
+  "special_conditions": false,
+  "measurement": "Обезличенный пример, условные данные",
+  "date_context": {
+    "mode": "design",
+    "basis": "Учебная дата сравнения без экспертизы"
+  },
+  "project_basis": "Учебное допущение о проверке условий по заданию и области действия",
+  "horizontal": true,
+  "steps": 3,
+  "leaf_mm": 1000,
+  "width_mm": 1500.0,
+  "guard_mm": 890.0,
+  "rise_mm": 460.0,
+  "training": true
+}

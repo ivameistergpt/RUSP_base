@@ -1,0 +1,22 @@
+{
+  "rule": "stair_guard",
+  "on": "2026-12-01",
+  "country": "RU",
+  "location": "Москва, условный учебный участок",
+  "stage": "design",
+  "work": "new",
+  "object": "apartment",
+  "route": "interior_stair",
+  "special_conditions": false,
+  "measurement": "Обезличенный учебный пример, условные данные",
+  "date_context": {
+    "mode": "design",
+    "basis": "Условная дата сравнения без экспертизы"
+  },
+  "project_basis": "Учебное допущение о выборе нормативного способа и проверке условий по заданию",
+  "handrail": true,
+  "guard_mm": 900.0,
+  "gap_mm": 120.0,
+  "building_mm": 36000,
+  "training": true
+}

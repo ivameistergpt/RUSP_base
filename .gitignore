@@ -1,0 +1,17 @@
+/outputs/
+/work/
+__pycache__/
+*.pyc
+*.rvt
+*.rfa
+*.log
+.env
+.DS_Store
+Thumbs.db
+*.sqlite*
+*.db
+*.pdf
+*.zip
+*.html
+*.xlsx
+/local/

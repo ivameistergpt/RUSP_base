@@ -1,0 +1,43 @@
+{
+  "rule": "survey",
+  "on": "2026-12-01",
+  "country": "RU",
+  "location": "Москва, условный учебный участок",
+  "stage": "operation",
+  "work": "operation",
+  "object": "public",
+  "route": "periodic_survey",
+  "special_conditions": false,
+  "measurement": "Обезличенный пример, условные данные",
+  "date_context": {
+    "mode": "operation",
+    "basis": "Условная дата эксплуатационного контроля"
+  },
+  "project_basis": "Учебное допущение о проверке условий по заданию и области действия",
+  "excluded_255": false,
+  "ordinary_surface_building": true,
+  "cycle": "subsequent",
+  "commissioned_on": "2010-03-01",
+  "last_survey_on": "2021-12-01",
+  "high_responsibility": false,
+  "adverse": false,
+  "seismicity": 6,
+  "high_hygiene": true,
+  "override": false,
+  "prior_report_override": false,
+  "reconstruction_or_influence": false,
+  "conditions_basis": "Учебная проверка условий эксплуатации и предыдущего заключения",
+  "grounds_4_3": {
+    "service_expiry": false,
+    "major_works": false,
+    "safety_defects": false,
+    "collapse_threat": false,
+    "impact_zone": false,
+    "owner_request": false,
+    "continued_use_decision": false,
+    "demolition_design": false,
+    "change_of_use": false,
+    "supervision_order": false
+  },
+  "training": true
+}

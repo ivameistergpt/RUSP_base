@@ -1,0 +1,23 @@
+{
+  "rule": "public_guard",
+  "on": "2026-12-01",
+  "country": "RU",
+  "location": "Москва, условный учебный участок",
+  "stage": "design",
+  "work": "new",
+  "object": "public",
+  "route": "external_guard",
+  "special_conditions": false,
+  "measurement": "Обезличенный учебный пример, условные данные",
+  "date_context": {
+    "mode": "design",
+    "basis": "Условная дата сравнения без экспертизы"
+  },
+  "project_basis": "Учебное допущение о выборе нормативного способа и проверке условий по заданию",
+  "element": "terrace",
+  "continuous": true,
+  "handrail": true,
+  "load_kn_m": 0.3,
+  "guard_mm": 1200.0,
+  "training": true
+}

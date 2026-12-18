@@ -1,0 +1,22 @@
+{
+  "rule": "inspection",
+  "on": "2026-12-01",
+  "country": "RU",
+  "location": "Москва, условный учебный участок",
+  "stage": "operation",
+  "work": "operation",
+  "object": "public",
+  "route": "routine_inspection",
+  "special_conditions": false,
+  "measurement": "Обезличенный пример, условные данные",
+  "date_context": {
+    "mode": "operation",
+    "basis": "Условная дата эксплуатационного контроля"
+  },
+  "project_basis": "Учебное допущение о проверке условий по заданию и области действия",
+  "excluded_255": false,
+  "ordinary_surface_building": true,
+  "high_responsibility": false,
+  "frequency": "weekly",
+  "training": true
+}

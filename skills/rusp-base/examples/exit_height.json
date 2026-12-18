@@ -1,0 +1,24 @@
+{
+  "rule": "exit_height",
+  "on": "2026-12-01",
+  "country": "RU",
+  "location": "Москва, условный учебный участок",
+  "stage": "design",
+  "work": "new",
+  "object": "public",
+  "route": "room_exit",
+  "special_conditions": false,
+  "measurement": "Обезличенный учебный пример, условные данные",
+  "date_context": {
+    "mode": "design",
+    "basis": "Условная дата сравнения без экспертизы"
+  },
+  "project_basis": "Учебное допущение о выборе нормативного способа и проверке условий по заданию",
+  "fire_basis": "Учебный сценарий применения нормативных документов по пожарной безопасности для указанного класса",
+  "fire_class": "Ф4.3",
+  "room": "not_permanently_occupied",
+  "marked": true,
+  "injury_safe": true,
+  "height_mm": 1800.0,
+  "training": true
+}

@@ -1,0 +1,20 @@
+{
+  "rule": "storage",
+  "on": "2026-12-01",
+  "country": "RU",
+  "location": "Москва, условный учебный участок",
+  "stage": "design",
+  "work": "new",
+  "object": "apartment",
+  "route": "resident_storage",
+  "special_conditions": false,
+  "measurement": "Обезличенный пример, условные данные",
+  "date_context": {
+    "mode": "design",
+    "basis": "Учебная дата сравнения без экспертизы"
+  },
+  "project_basis": "Учебное допущение о проверке условий по заданию и области действия",
+  "socket_count": 1,
+  "building_mm": 36000,
+  "training": true
+}

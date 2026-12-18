@@ -1,0 +1,26 @@
+{
+  "rule": "accessible_exit",
+  "on": "2026-12-01",
+  "country": "RU",
+  "location": "Москва, условный учебный участок",
+  "stage": "design",
+  "work": "new",
+  "object": "public",
+  "route": "room_exit",
+  "special_conditions": false,
+  "measurement": "Обезличенный учебный пример, условные данные",
+  "date_context": {
+    "mode": "design",
+    "basis": "Условная дата сравнения без экспертизы"
+  },
+  "project_basis": "Учебное допущение о выборе нормативного способа и проверке условий по заданию",
+  "open_access": true,
+  "accessible_route": true,
+  "car_storage": false,
+  "m2_m4": 12,
+  "nm_nt": 4,
+  "m4": true,
+  "fire_class": "Ф4.3",
+  "clear_mm": 900.0,
+  "training": true
+}

@@ -1,0 +1,27 @@
+{
+  "rule": "stair_exit",
+  "on": "2026-12-01",
+  "country": "RU",
+  "location": "Москва, условный учебный участок",
+  "stage": "design",
+  "work": "new",
+  "object": "public",
+  "route": "stairwell_exit",
+  "special_conditions": false,
+  "measurement": "Обезличенный пример, условные данные",
+  "date_context": {
+    "mode": "design",
+    "basis": "Учебная дата сравнения без экспертизы"
+  },
+  "project_basis": "Учебное допущение о проверке условий по заданию и области действия",
+  "fire_class": "Ф4.3",
+  "fire_basis": "Условный выбор нормативного способа и проверка специальных условий для учебного примера",
+  "destination": "outdoors",
+  "width_basis": "Учебный расчёт ширины марша",
+  "exit_widths_mm": [
+    900.0,
+    900.0
+  ],
+  "required_mm": 1800.0,
+  "training": true
+}

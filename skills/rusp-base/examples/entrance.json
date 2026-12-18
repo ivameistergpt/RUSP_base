@@ -1,0 +1,23 @@
+{
+  "rule": "entrance",
+  "on": "2026-12-01",
+  "country": "RU",
+  "location": "Москва, условный учебный участок",
+  "stage": "design",
+  "work": "new",
+  "object": "public",
+  "route": "entrance_platform",
+  "special_conditions": false,
+  "measurement": "Обезличенный учебный пример, условные данные",
+  "date_context": {
+    "mode": "design",
+    "basis": "Условная дата сравнения без экспертизы"
+  },
+  "project_basis": "Учебное допущение о выборе нормативного способа и проверке условий по заданию",
+  "open_access": true,
+  "accessible_route": true,
+  "has_ramp": true,
+  "width_mm": 2200.0,
+  "depth_mm": 2150.0,
+  "training": true
+}

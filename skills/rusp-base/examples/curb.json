@@ -1,0 +1,27 @@
+{
+  "rule": "curb",
+  "on": "2026-12-01",
+  "country": "RU",
+  "location": "Москва, условный учебный участок",
+  "stage": "design",
+  "work": "new",
+  "object": "public",
+  "route": "curb",
+  "special_conditions": false,
+  "measurement": "Обезличенный учебный пример, условные данные",
+  "date_context": {
+    "mode": "design",
+    "basis": "Условная дата сравнения без экспертизы"
+  },
+  "project_basis": "Учебное допущение о выборе нормативного способа и проверке условий по заданию",
+  "open_access": true,
+  "accessible_route": true,
+  "cross_permille": 10,
+  "constrained": false,
+  "long_permille": 60,
+  "sloped_sides": true,
+  "side_permille": 180,
+  "width_mm": 1500.0,
+  "path_mm": 1800.0,
+  "training": true
+}

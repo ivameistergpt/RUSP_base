@@ -1,0 +1,29 @@
+{
+  "rule": "entry_levels",
+  "on": "2026-12-01",
+  "country": "RU",
+  "location": "Москва, условный учебный участок",
+  "stage": "design",
+  "work": "new",
+  "object": "public",
+  "route": "accessible_entrance",
+  "special_conditions": false,
+  "measurement": "Обезличенный пример, условные данные",
+  "date_context": {
+    "mode": "design",
+    "basis": "Учебная дата сравнения без экспертизы"
+  },
+  "project_basis": "Учебное допущение о проверке условий по заданию и области действия",
+  "open_access": true,
+  "accessible_route": true,
+  "stairs": true,
+  "main_entry": true,
+  "divider_bilateral": false,
+  "ramp_present": true,
+  "rail_free": true,
+  "slope_permille": 100,
+  "one_side": true,
+  "stair_width_mm": 4000,
+  "rise_mm": 200.0,
+  "training": true
+}

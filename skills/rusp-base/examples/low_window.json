@@ -1,0 +1,22 @@
+{
+  "rule": "low_window",
+  "on": "2026-12-01",
+  "country": "RU",
+  "location": "Москва, условный учебный участок",
+  "stage": "design",
+  "work": "new",
+  "object": "apartment",
+  "route": "apartment_window",
+  "special_conditions": false,
+  "measurement": "Обезличенный пример, условные данные",
+  "date_context": {
+    "mode": "design",
+    "basis": "Учебная дата сравнения без экспертизы"
+  },
+  "project_basis": "Учебное допущение о проверке условий по заданию и области действия",
+  "safety_measures": true,
+  "standard_56926": true,
+  "glazing_mm": 890.0,
+  "building_mm": 36000,
+  "training": true
+}

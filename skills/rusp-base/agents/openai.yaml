@@ -1,0 +1,7 @@
+interface:
+  display_name: "RUSP_base"
+  short_description: "Поиск и проверка СП и ГОСТ РФ в интернете"
+  default_prompt: "Используй $rusp-base при выборе решения и сверь итог с первоисточниками в интернете. Дай ссылки на применимые пункты."
+
+policy:
+  allow_implicit_invocation: true

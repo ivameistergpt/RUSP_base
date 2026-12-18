@@ -1,0 +1,24 @@
+{
+  "rule": "grate",
+  "on": "2026-12-01",
+  "country": "RU",
+  "location": "Москва, условный учебный участок",
+  "stage": "design",
+  "work": "new",
+  "object": "public",
+  "route": "grate_before_slope",
+  "special_conditions": false,
+  "measurement": "Обезличенный учебный пример, условные данные",
+  "date_context": {
+    "mode": "design",
+    "basis": "Условная дата сравнения без экспертизы"
+  },
+  "project_basis": "Учебное допущение о выборе нормативного способа и проверке условий по заданию",
+  "open_access": true,
+  "accessible_route": true,
+  "outside_clear": false,
+  "perpendicular_cutoff": true,
+  "cell": "slot",
+  "opening_mm": 13,
+  "training": true
+}

@@ -1,0 +1,28 @@
+{
+  "rule": "paving",
+  "on": "2026-12-01",
+  "country": "RU",
+  "location": "Москва, условный учебный участок",
+  "stage": "design",
+  "work": "new",
+  "object": "public",
+  "route": "pedestrian_surface",
+  "special_conditions": false,
+  "measurement": "Обезличенный пример, условные данные",
+  "date_context": {
+    "mode": "design",
+    "basis": "Учебная дата сравнения без экспертизы"
+  },
+  "project_basis": "Учебное допущение о проверке условий по заданию и области действия",
+  "open_access": true,
+  "accessible_route": true,
+  "hard": true,
+  "even": true,
+  "no_vibration": true,
+  "loose": false,
+  "blocks": true,
+  "joint_mm": 10,
+  "weather": "ordinary",
+  "friction": 0.75,
+  "training": true
+}

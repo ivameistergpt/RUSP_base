@@ -1,0 +1,27 @@
+{
+  "rule": "evac_corridor",
+  "on": "2026-12-01",
+  "country": "RU",
+  "location": "Москва, условный учебный участок",
+  "stage": "design",
+  "work": "new",
+  "object": "public",
+  "route": "evac_corridor",
+  "special_conditions": false,
+  "measurement": "Обезличенный пример, условные данные",
+  "date_context": {
+    "mode": "design",
+    "basis": "Учебная дата сравнения без экспертизы"
+  },
+  "project_basis": "Учебное допущение о проверке условий по заданию и области действия",
+  "fire_class": "Ф4.3",
+  "fire_basis": "Условный выбор нормативного способа и проверка специальных условий для учебного примера",
+  "evacuees": 51,
+  "section": "corridor",
+  "door_layout": "both",
+  "equal_leaves": true,
+  "leaf_mm": 900.0,
+  "width_mm": 1650.0,
+  "opposite_mm": 10000,
+  "training": true
+}
