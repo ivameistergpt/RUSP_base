@@ -1,4 +1,4 @@
-"""Routing for the 34 calculators. Edition is an algorithm assumption, never a live status."""
+"""Routing for the calculation tools. Edition is an algorithm assumption, never a live status."""
 
 RULES = {'ramp': {'code': 'СП 59.13330.2020',
           'clause': '5.1.14',

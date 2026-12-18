@@ -27,7 +27,8 @@ class Calculators(unittest.TestCase):
         self.addCleanup(fixed.stop)
 
     def test_examples_all_arithmetic_only(self):
-        self.assertEqual(len(check.RULES), 34)
+        self.assertTrue(check.RULES)
+        self.assertEqual(set(check.RULES), {p.stem for p in (SKILL / "examples").glob("*.json")})
         for name in check.RULES:
             with self.subTest(name=name):
                 result = run(name)
